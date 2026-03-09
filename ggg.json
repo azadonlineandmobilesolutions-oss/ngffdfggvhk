@@ -1,0 +1,7 @@
+{
+  "dialog_message": "Welcome to Azad App. Choose an option below.",
+  "button1_text": "YubaSathi Website",
+  "button1_link": "https://yubasathi.wb.gov.in/",
+  "button2_text": "AI Studio Chat",
+  "button2_link": "https://aistudio.google.com/prompts/new_chat"
+}
